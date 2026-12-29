@@ -39,6 +39,13 @@
   <img src="https://hits.sh/github.com/NIKHIL2K5.svg?style=for-the-badge&label=PROFILE%20VIEWS&color=00d9ff&labelColor=0d1117" alt="Profile views"/>
 </p>
 
+<!-- OWASP legacy2mcp Contributor Badge -->
+<p align="center">
+  <a href="https://legacy2mcp.com/badge/NIKHIL2K5/black" target="_blank">
+    <img src="https://legacy2mcp.com/badge/NIKHIL2K5/image.png?v=5" alt="OWASP legacy2mcp contributor" width="480" />
+  </a>
+</p>
+
 </div>
 
 ---
